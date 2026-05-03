@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Special Message 💖</title>
+  <style>
+    body {
+      background: black;
+      color: white;
+      text-align: center;
+      font-family: Arial;
+    }
+
+    .heart {
+      color: red;
+      font-size: 30px;
+      animation: blink 1s infinite;
+    }
+
+    @keyframes blink {
+      0% {opacity: 1;}
+      50% {opacity: 0.3;}
+      100% {opacity: 1;}
+    }
+
+    .msg {
+      margin-top: 30px;
+      font-size: 20px;
+    }
+  </style>
+</head>
+
+<body>
+
+<h1 class="heart">❤️ ❤️ ❤️</h1>
+
+<div class="msg" id="text"></div>
+
+<script>
+let name = prompt("Tumhara naam kya hai? ❤️");
+
+let messages = [
+  name + ", tum meri life ki sabse special person ho ❤️",
+  "Tumhari smile meri happiness hai 😊",
+  "Main lucky hu ki tum meri life me ho 💫",
+  "I Love You ❤️"
+];
+
+let i = 0;
+
+function showText() {
+  if (i < messages.length) {
+    document.getElementById("text").innerHTML += messages[i] + "<br><br>";
+    i++;
+    setTimeout(showText, 1500);
+  }
+}
+
+showText();
+</script>
+
+</body>
+</html>
